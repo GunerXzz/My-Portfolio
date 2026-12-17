@@ -1,153 +1,638 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sok Chanmony | Portfolio</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sok Chanmony — Graphic Designer &amp; Web Designer</title>
+  <meta name="description" content="Portfolio of Sok Chanmony (GunerXzz) — Graphic Designer &amp; Web Designer based in Phnom Penh, Cambodia. Featuring brand campaigns, packaging, product catalogues, and full-stack web applications." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-    <!-- Background Glow Effects -->
-    <div class="glow-blob blob-1"></div>
-    <div class="glow-blob blob-2"></div>
+  <!-- Subtle ambient grid + studio glow -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
 
-    <nav class="navbar glass">
-        <div class="logo">SC<span class="dot">.</span></div>
-        <ul class="nav-links">
-            <li><a href="#about" class="hover-underline">Profile</a></li>
-            <li><a href="#experience" class="hover-underline">Experience</a></li>
-            <li><a href="#education" class="hover-underline">Education</a></li>
-        </ul>
-    </nav>
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Sok Chanmony Home">
+        <span class="brand-mark">SC<span class="accent">.</span></span>
+        <span class="brand-sub">SOK CHANMONY</span>
+      </a>
 
-    <header class="hero slide-up">
-        <div class="hero-content">
-            <h2 class="subtitle">Hello, I am</h2>
-            <h1 class="title-gradient">Sok Chanmony </h1>
-            <p class="tagline">Graphic Designer & Web Designer </p>
-            <p class="bio">Turning complex ideas into beautiful, functional digital experiences .</p>
-            <a href="#experience" class="btn-primary">Explore My Work</a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#graphic-work">Graphic Design</a>
+        <a href="#web-work">Web Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <a href="https://www.canva.com/d/0MfE_wRkvZGkFwH" target="_blank" rel="noopener noreferrer" class="nav-cv-pill">
+          View CV
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle light or dark mode" title="Toggle Light / Dark Mode">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="icon-btn mobile-toggle" id="mobileMenuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            <span>Available for Graphic Design &amp; Web Roles &middot; Phnom Penh, KH</span>
+          </div>
+
+          <h1 class="hero-title">
+            Visual brands.<br />
+            <span class="text-accent">Sharp</span> web builds.
+          </h1>
+
+          <p class="hero-lead">
+            I'm <strong>Sok Chanmony</strong> — a Graphic Designer &amp; Web Designer turning brand ideas into luxury product campaigns, commercial packaging, promotional videos, and responsive full-stack web applications.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#graphic-work" class="btn btn-primary">
+              Explore Graphic Work
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#web-work" class="btn btn-secondary">View Web Projects</a>
+            <a href="https://www.canva.com/d/0MfE_wRkvZGkFwH" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">CV / Resume</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-num">3+</span>
+              <span class="stat-label">Years Creating</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">19</span>
+              <span class="stat-label">Curated Artworks</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">5+</span>
+              <span class="stat-label">Web Systems</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">Design + Code</span>
+              <span class="stat-label">Dual-Discipline</span>
+            </div>
+          </div>
         </div>
-    </header>
 
-    <section id="about" class="section slide-up">
-        <h2 class="section-title">Core <span class="title-gradient">Arsenal</span></h2>
-        <div class="skills-container">
-            <div class="glass-card skill-card">
-                <h3>Design & UI/UX</h3>
-                <p>Graphic & Visual Design, Branding, Typography, Layout, Figma Prototyping </p>
+        <div class="hero-portrait-wrap reveal">
+          <div class="portrait-card">
+            <div class="portrait-frame">
+              <img src="assets/portrait.png" alt="Sok Chanmony — Graphic Designer and Web Designer" loading="eager" />
             </div>
-            <div class="glass-card skill-card">
-                <h3>Front-End</h3>
-                <p>HTML, CSS, JavaScript, Tailwind, Bootstrap </p>
+            <div class="portrait-meta">
+              <div>
+                <div class="portrait-name">Sok Chanmony</div>
+                <div class="portrait-role">Graphic &amp; Web Designer &middot; CS Senior</div>
+              </div>
+              <div class="portrait-socials">
+                <a href="https://github.com/GunerXzz" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.08 11.08 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                </a>
+                <a href="https://t.me/Monyyzzzz" target="_blank" rel="noopener noreferrer" aria-label="Telegram" title="Telegram @Monyyzzzz">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+                </a>
+                <a href="mailto:sokchanmony001@gmail.com" aria-label="Email" title="sokchanmony001@gmail.com">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </a>
+              </div>
             </div>
-            <div class="glass-card skill-card">
-                <h3>Back-End</h3>
-                <p>PHP, SQL, System Diagnosis, Client Support </p>
+            <div class="discipline-strip">
+              <span>Photoshop</span>
+              <span>Illustrator</span>
+              <span>Figma</span>
+              <span>Vue / Nuxt</span>
+              <span>PHP / SQL</span>
             </div>
-            <div class="glass-card skill-card">
-                <h3>Media & Content</h3>
-                <p>Premiere Pro, CapCut, AI Image/Video Tools, Canva </p>
-            </div>
+          </div>
         </div>
+      </div>
     </section>
 
-    <section id="experience" class="section slide-up">
-        <h2 class="section-title">Career <span class="title-gradient">Journey</span></h2>
-        <div class="timeline">
-            
-            <div class="timeline-item glass-card">
-                <div class="date-badge">2026 - Present </div>
-                <h3>Graphic Designer <span class="company">@ Hair Embassy </span></h3>
-                <p>Develop creative graphic designs, branding, and visual identities tailored to client needs . Produce a wide range of visual content to drive marketing and branding initiatives .</p>
-            </div>
-
-            <div class="timeline-item glass-card">
-                <div class="date-badge">2025 - Present </div>
-                <h3>Graphic Designer <span class="company">@ JL co.ltd </span></h3>
-                <p>Develop creative graphic designs, branding, and visual identities tailored to client needs . Produce a wide range of visual content to drive marketing and branding initiatives .</p>
-            </div>
-
-            <div class="timeline-item glass-card">
-                <div class="date-badge">2025 - Present </div>
-                <h3>Web Design Freelance <span class="company">@ Self-Employed </span></h3>
-                <p>Designed and developed a professional corporate website featuring a custom-themed UI and a fully integrated multi-language translation system . Designed and built a modern, responsive service-based website, ensuring an intuitive user interface and smooth navigation to showcase brand offerings .</p>
-            </div>
-
-            <div class="timeline-item glass-card">
-                <div class="date-badge">2024 - Present </div>
-                <h3>Graphic Designer and Video Editor <span class="company">@ Pidan Khmer Silk </span></h3>
-                <p>Design visually compelling graphics and digital marketing materials to showcase premium silk products . Edit and produce engaging video content to promote the brand and its heritage across social media platforms .</p>
-            </div>
-
-            <div class="timeline-item glass-card">
-                <div class="date-badge">2023 - Present </div>
-                <h3>Freelance Graphic Designer <span class="company">@ Self-Employed </span></h3>
-                <p>Collaborate directly with clients to design custom logos, brand identities, and marketing collateral . Produce high-quality digital assets for social media campaigns, print materials, and website user interfaces . Manage multiple design projects simultaneously, ensuring all deliverables meet client specifications and deadlines .</p>
-            </div>
-
-            <div class="timeline-item glass-card">
-                <div class="date-badge">2024 </div>
-                <h3>Graphic Designer and Video Editor Intern <span class="company">@ The Seed Cambodia </span></h3>
-                <p>Design engaging posters and visual assets for social media and marketing campaigns . Edit video content for promotional materials and organizational events .</p>
-            </div>
-
-            <div class="timeline-item glass-card">
-                <div class="date-badge">2023 </div>
-                <h3>Project Volunteer <span class="company">@ Cambodia Anti-Tuberculosis Association (CATA) </span></h3>
-                <p>Collected, recorded, and accurately reported data to the program officer using standardized collection forms . Coordinated and arranged training sessions held in local health centers and community venues .</p>
-            </div> 
-
+    <!-- Graphic Design Gallery Section -->
+    <section class="section" id="graphic-work">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">01 / GRAPHIC DESIGN PORTFOLIO</span>
+            <h2 class="section-title">Selected Visual &amp; Brand Work</h2>
+          </div>
+          <p class="section-desc">
+            Commercial posters, luxury haircare campaigns, trilingual product catalogues, packaging die-lines, and Khmer cultural artwork. Click any piece to inspect full resolution.
+          </p>
         </div>
+
+        <!-- Interactive Category Filters -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter graphic design work by category">
+          <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">
+            All Works <span class="filter-count" data-count="all">19</span>
+          </button>
+          <button class="filter-btn" type="button" data-filter="beauty" role="tab" aria-selected="false">
+            Beauty &amp; Product <span class="filter-count" data-count="beauty">5</span>
+          </button>
+          <button class="filter-btn" type="button" data-filter="packaging" role="tab" aria-selected="false">
+            Packaging &amp; Print <span class="filter-count" data-count="packaging">5</span>
+          </button>
+          <button class="filter-btn" type="button" data-filter="promo" role="tab" aria-selected="false">
+            Promos &amp; Social <span class="filter-count" data-count="promo">5</span>
+          </button>
+          <button class="filter-btn" type="button" data-filter="cultural" role="tab" aria-selected="false">
+            Cultural &amp; Holiday <span class="filter-count" data-count="cultural">4</span>
+          </button>
+        </div>
+
+        <!-- Masonry Gallery Grid (Populated via JS for lightbox sync) -->
+        <div class="gallery-masonry" id="galleryGrid"></div>
+      </div>
     </section>
 
-    <section id="education" class="section slide-up">
-        <h2 class="section-title">Academic <span class="title-gradient">Background</span></h2>
-        <div class="skills-container">
-            
-            <div class="glass-card skill-card">
-                <h3>Web Development Bootcamp </h3>
-                <p class="company">Udemy | 2025 </p>
-            </div>
-
-            <div class="glass-card skill-card">
-                <h3>Chinese Language Studies </h3>
-                <p class="company">Confucius Institute of the Royal Academy of Cambodia | 2024 - Present </p>
-            </div>
-
-            <div class="glass-card skill-card">
-                <h3>Graphic Design Short-Term Certificate Program </h3>
-                <p class="company">National Institute of Entrepreneurship and Innovation | 2024 </p>
-            </div>
-
-            <div class="glass-card skill-card">
-                <h3>Bachelor of Science in Computer Science </h3>
-                <p class="company">Western University | 2023 - Present </p>
-            </div>
-
-            <div class="glass-card skill-card">
-                <h3>High School Diploma </h3>
-                <p class="company">Chea Sim Santhormuk High School | 2023 </p>
-            </div>
-
-            <div class="glass-card skill-card">
-                <h3>English Diploma </h3>
-                <p class="company">Paññāsāstra University of Cambodia | 2021 </p>
-            </div>
-
+    <!-- Web Design & Full-Stack Projects Section -->
+    <section class="section section-alt" id="web-work">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">02 / WEB DESIGN &amp; ENGINEERING</span>
+            <h2 class="section-title">Web Applications &amp; Code</h2>
+          </div>
+          <p class="section-desc">
+            Full-stack retail platforms, bilingual interfaces, translation workflows, and responsive client websites engineered from UI wireframe to production deployment.
+          </p>
         </div>
+
+        <div class="web-grid">
+          <!-- Project 1: POS & Store Management System -->
+          <article class="web-card web-card-featured reveal">
+            <div class="web-preview preview-pos">
+              <div class="browser-dots"><span></span><span></span><span></span><small>pos-terminal.nuxt.app</small></div>
+              <div class="mock-pos-body">
+                <div class="mock-sidebar">
+                  <div class="mock-pill active">POS Terminal</div>
+                  <div class="mock-pill">Inventory</div>
+                  <div class="mock-pill">Invoices</div>
+                  <div class="mock-pill">EN / KH i18n</div>
+                </div>
+                <div class="mock-main">
+                  <div class="mock-stats-row">
+                    <div class="mock-kpi"><span>Daily Sales</span><strong>$4,280</strong></div>
+                    <div class="mock-kpi"><span>Orders</span><strong>148</strong></div>
+                    <div class="mock-kpi accent-kpi"><span>Mode</span><strong>Dark / Light</strong></div>
+                  </div>
+                  <div class="mock-bars">
+                    <div style="height:52%"></div><div style="height:74%"></div><div style="height:60%"></div><div style="height:92%"></div><div style="height:80%"></div><div style="height:100%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="web-content">
+              <div class="web-meta-row">
+                <span class="web-badge">Flagship Full-Stack UI</span>
+                <span class="web-year">2025 – 2026</span>
+              </div>
+              <h3>POS &amp; Store Management System</h3>
+              <p>
+                Enterprise retail Point of Sale and real-time inventory platform built with Nuxt 3, Vue 3, and Tailwind CSS. Features bilingual English/Khmer internationalization (<code>@nuxtjs/i18n</code>), instant dark/light color mode, barcode/SKU checkout, invoice configuration, and sales analytics.
+              </p>
+              <div class="tech-tags">
+                <span>Nuxt 3</span><span>Vue 3</span><span>TypeScript</span><span>Tailwind CSS</span><span>EN/KH i18n</span>
+              </div>
+              <div class="web-links">
+                <a href="https://github.com/GunerXzz/Pos-and-Managment-System" target="_blank" rel="noopener noreferrer" class="btn-link">
+                  View on GitHub
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: POS Cashier Backend Engine -->
+          <article class="web-card reveal">
+            <div class="web-preview preview-api">
+              <div class="browser-dots"><span></span><span></span><span></span><small>api/v1/checkout</small></div>
+              <div class="mock-code">
+                <div><span class="c-key">POST</span> <span class="c-str">/api/v1/transactions/checkout</span></div>
+                <div><span class="c-muted">// ACID Inventory &amp; Cashier Engine</span></div>
+                <div>{ <span class="c-prop">"sku_count"</span>: 14, <span class="c-prop">"status"</span>: <span class="c-ok">"committed"</span>,</div>
+                <div>&nbsp;&nbsp;<span class="c-prop">"ledger_sync"</span>: <span class="c-ok">true</span>, <span class="c-prop">"db"</span>: <span class="c-str">"MySQL"</span> }</div>
+              </div>
+            </div>
+            <div class="web-content">
+              <div class="web-meta-row">
+                <span class="web-badge">Backend Architecture</span>
+                <span class="web-year">2025</span>
+              </div>
+              <h3>POS Transaction &amp; Cashier Engine</h3>
+              <p>
+                High-throughput relational cashier service managing product SKUs, transactional inventory logs, and cash register checkouts with strict ACID compliance for retail reliability.
+              </p>
+              <div class="tech-tags">
+                <span>PHP 8.3</span><span>Laravel 11</span><span>MySQL</span><span>REST API</span>
+              </div>
+              <div class="web-links">
+                <a href="https://github.com/GunerXzz/POS" target="_blank" rel="noopener noreferrer" class="btn-link">
+                  View Repository
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Universal Translation Assistant -->
+          <article class="web-card reveal">
+            <div class="web-preview preview-translate">
+              <div class="browser-dots"><span></span><span></span><span></span><small>translation-assistant</small></div>
+              <div class="mock-translate">
+                <div class="mock-lang-box">
+                  <small>SOURCE &middot; EN</small>
+                  <p>Design meets functional engineering.</p>
+                </div>
+                <div class="mock-arrow">&rarr;</div>
+                <div class="mock-lang-box accent-box">
+                  <small>TARGET &middot; KH / ZH</small>
+                  <p>ការរចនាដ៏ស្រស់ស្អាត និងប្រសិទ្ធភាពខ្ពស់</p>
+                </div>
+              </div>
+            </div>
+            <div class="web-content">
+              <div class="web-meta-row">
+                <span class="web-badge">Web Application</span>
+                <span class="web-year">2025 – 2026</span>
+              </div>
+              <h3>Universal Translation Assistant</h3>
+              <p>
+                Web-based multilingual translation application featuring a clean template interface, modular Python translation engine, and automated quality audit tests.
+              </p>
+              <div class="tech-tags">
+                <span>Python</span><span>HTML5</span><span>CSS3</span><span>Translation Engine</span>
+              </div>
+              <div class="web-links">
+                <a href="https://github.com/GunerXzz/Translation-Assistant" target="_blank" rel="noopener noreferrer" class="btn-link">
+                  View Repository
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Freelance Corporate & Service Websites -->
+          <article class="web-card reveal">
+            <div class="web-preview preview-client">
+              <div class="browser-dots"><span></span><span></span><span></span><small>client-builds / responsive</small></div>
+              <div class="mock-client-grid">
+                <div class="mock-site-card">
+                  <span class="mock-tag">Multi-Language UI</span>
+                  <strong>Corporate Website</strong>
+                  <small>Custom Theme + Translation Switcher</small>
+                </div>
+                <div class="mock-site-card">
+                  <span class="mock-tag">Mobile-First</span>
+                  <strong>Service Platform</strong>
+                  <small>Intuitive UX &amp; Brand Showcase</small>
+                </div>
+              </div>
+            </div>
+            <div class="web-content">
+              <div class="web-meta-row">
+                <span class="web-badge">Client Case Studies</span>
+                <span class="web-year">2025 – Present</span>
+              </div>
+              <h3>Freelance Corporate &amp; Service Websites</h3>
+              <p>
+                Designed and built a custom-themed corporate website with a fully integrated multi-language translation system, alongside a responsive service-based website focused on intuitive navigation and brand conversion.
+              </p>
+              <div class="tech-tags">
+                <span>Figma UI</span><span>HTML/CSS/JS</span><span>Tailwind</span><span>Multi-Language</span>
+              </div>
+              <div class="web-links">
+                <a href="#contact" class="btn-link">
+                  Request Live Walkthrough
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Motivation & Typographic Portal -->
+          <article class="web-card reveal">
+            <div class="web-preview preview-typo">
+              <div class="browser-dots"><span></span><span></span><span></span><small>gunerxzz.github.io/motivation</small></div>
+              <div class="mock-typo-quote">
+                <span class="serif-quote">&ldquo;Good design is as little design as possible.&rdquo;</span>
+                <small>EDITORIAL TYPOGRAPHY STUDY</small>
+              </div>
+            </div>
+            <div class="web-content">
+              <div class="web-meta-row">
+                <span class="web-badge">Editorial Web Study</span>
+                <span class="web-year">Live Demo</span>
+              </div>
+              <h3>Motivation &amp; Typographic Portal</h3>
+              <p>
+                Minimalist editorial web experience exploring classical serif hierarchy (Libre Baskerville), balanced negative space, and clean CSS layout craft deployed on GitHub Pages.
+              </p>
+              <div class="tech-tags">
+                <span>HTML5</span><span>CSS3</span><span>Typography</span><span>GitHub Pages</span>
+              </div>
+              <div class="web-links">
+                <a href="https://gunerxzz.github.io/motivation/" target="_blank" rel="noopener noreferrer" class="btn-link">
+                  Live Demo
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+                <a href="https://github.com/GunerXzz/motivation" target="_blank" rel="noopener noreferrer" class="btn-link muted-link">
+                  Source Code
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <footer class="glass">
-        <h2 class="title-gradient">Let's Connect</h2>
-        <p>Sangkat Chaom Chav II, Khan Pousenchey, Phnom Penh </p>
-        <div class="contact-pills">
-            <span class="pill">sokchanmony001@gmail.com </span>
-            <span class="pill">+855(0)61685 887 </span>
+    <!-- Experience, Skills & Education Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">03 / BACKGROUND &amp; CAPABILITIES</span>
+            <h2 class="section-title">Experience, Skills &amp; Education</h2>
+          </div>
+          <a href="https://www.canva.com/d/0MfE_wRkvZGkFwH" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            Open Full CV on Canva
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+          </a>
         </div>
-    </footer>
 
-    <script src="js/script.js"></script>
+        <div class="resume-grid">
+          <!-- Left Column: Skills, Languages, Education -->
+          <div class="resume-side reveal">
+            <div class="panel-card">
+              <h3 class="panel-title">Skills &amp; Tools</h3>
+              <div class="skill-group">
+                <h4>Visual &amp; Brand Design</h4>
+                <div class="chip-list">
+                  <span>Adobe Photoshop</span><span>Adobe Illustrator</span><span>Branding</span><span>Packaging &amp; Die-Lines</span><span>Product Catalogues</span><span>Khmer Typography</span><span>Canva</span>
+                </div>
+              </div>
+              <div class="skill-group">
+                <h4>UI/UX &amp; Motion</h4>
+                <div class="chip-list">
+                  <span>Figma</span><span>UI Prototyping</span><span>Adobe Premiere Pro</span><span>CapCut</span><span>AI Creative Tools</span>
+                </div>
+              </div>
+              <div class="skill-group">
+                <h4>Web Engineering</h4>
+                <div class="chip-list">
+                  <span>HTML5 / CSS3</span><span>JavaScript</span><span>TypeScript</span><span>Vue 3 / Nuxt 3</span><span>Tailwind CSS</span><span>Bootstrap</span><span>PHP / Laravel</span><span>SQL / MySQL</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel-card">
+              <h3 class="panel-title">Languages</h3>
+              <div class="lang-list">
+                <div class="lang-row">
+                  <div class="lang-label"><span>Khmer</span><small>Native</small></div>
+                  <div class="lang-bar"><span style="width: 100%"></span></div>
+                </div>
+                <div class="lang-row">
+                  <div class="lang-label"><span>English</span><small>Fluent</small></div>
+                  <div class="lang-bar"><span style="width: 82%"></span></div>
+                </div>
+                <div class="lang-row">
+                  <div class="lang-label"><span>Chinese</span><small>Beginner (Learning)</small></div>
+                  <div class="lang-bar"><span style="width: 18%"></span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel-card">
+              <h3 class="panel-title">Education</h3>
+              <ul class="edu-list">
+                <li>
+                  <span class="edu-year">2023 – Present</span>
+                  <strong>B.S. in Computer Science</strong>
+                  <p>Western University</p>
+                </li>
+                <li>
+                  <span class="edu-year">2025</span>
+                  <strong>Web Development Bootcamp</strong>
+                  <p>Udemy</p>
+                </li>
+                <li>
+                  <span class="edu-year">2024 – Present</span>
+                  <strong>Chinese Language Studies</strong>
+                  <p>Confucius Institute, Royal Academy of Cambodia</p>
+                </li>
+                <li>
+                  <span class="edu-year">2024</span>
+                  <strong>Graphic Design Short-Term Certificate</strong>
+                  <p>National Institute of Entrepreneurship &amp; Innovation</p>
+                </li>
+                <li>
+                  <span class="edu-year">2021</span>
+                  <strong>English Diploma</strong>
+                  <p>Paññāsāstra University of Cambodia</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right Column: Reverse-Chronological Work Experience -->
+          <div class="resume-main reveal">
+            <div class="exp-timeline">
+              <article class="exp-item">
+                <div class="exp-head">
+                  <div>
+                    <h3>Graphic Designer <span class="exp-type">Part-time / Contract</span></h3>
+                    <div class="exp-org">Hair Embassy &middot; Phnom Penh</div>
+                  </div>
+                  <span class="exp-date">2026 – Present</span>
+                </div>
+                <ul>
+                  <li>Design luxury haircare product campaigns, Kérastase promotional visuals, and seasonal social media artwork aligned with salon brand standards.</li>
+                  <li>Produce high-converting promotional banners, recruitment posters, and digital marketing assets across Facebook and Telegram.</li>
+                </ul>
+              </article>
+
+              <article class="exp-item">
+                <div class="exp-head">
+                  <div>
+                    <h3>Graphic Designer <span class="exp-type">Part-time / Contract</span></h3>
+                    <div class="exp-org">JL Co., Ltd.</div>
+                  </div>
+                  <span class="exp-date">2025 – Present</span>
+                </div>
+                <ul>
+                  <li>Design trilingual product catalogues, commercial packaging die-lines, and branded print collateral.</li>
+                  <li>Create marketing posters, giveaway campaigns, and visual identity assets tailored to retail and corporate initiatives.</li>
+                </ul>
+              </article>
+
+              <article class="exp-item">
+                <div class="exp-head">
+                  <div>
+                    <h3>Freelance Web Designer</h3>
+                    <div class="exp-org">Self-Employed</div>
+                  </div>
+                  <span class="exp-date">2025 – Present</span>
+                </div>
+                <ul>
+                  <li>Design and develop corporate websites featuring custom-themed UI and integrated multi-language translation systems.</li>
+                  <li>Build modern, responsive service-based web applications with clean front-end architecture and intuitive navigation.</li>
+                </ul>
+              </article>
+
+              <article class="exp-item">
+                <div class="exp-head">
+                  <div>
+                    <h3>Graphic Designer &amp; Video Editor <span class="exp-type">Part-time / Contract</span></h3>
+                    <div class="exp-org">Pidan Khmer Silk</div>
+                  </div>
+                  <span class="exp-date">2024 – Present</span>
+                </div>
+                <ul>
+                  <li>Design brand packaging (eco bags, crimson luxury paper bags), cultural campaigns, and digital promotions showcasing Cambodian silk heritage.</li>
+                  <li>Edit and produce engaging promotional video content for social media platforms.</li>
+                </ul>
+              </article>
+
+              <article class="exp-item">
+                <div class="exp-head">
+                  <div>
+                    <h3>Freelance Graphic Designer</h3>
+                    <div class="exp-org">Self-Employed</div>
+                  </div>
+                  <span class="exp-date">2023 – Present</span>
+                </div>
+                <ul>
+                  <li>Collaborate directly with clients to deliver logos, brand identities, holiday posters, packaging, and web UI assets on tight deadlines.</li>
+                </ul>
+              </article>
+
+              <article class="exp-item">
+                <div class="exp-head">
+                  <div>
+                    <h3>Graphic Designer &amp; Video Editor Intern</h3>
+                    <div class="exp-org">The Seed Cambodia</div>
+                  </div>
+                  <span class="exp-date">2024</span>
+                </div>
+                <ul>
+                  <li>Designed promotional posters and edited event video content for marketing and organizational outreach.</li>
+                </ul>
+              </article>
+
+              <article class="exp-item">
+                <div class="exp-head">
+                  <div>
+                    <h3>Project Volunteer</h3>
+                    <div class="exp-org">Cambodia Anti-Tuberculosis Association (CATA)</div>
+                  </div>
+                  <span class="exp-date">2023</span>
+                </div>
+                <ul>
+                  <li>Collected and reported standardized field data and coordinated training sessions at local health centers and community venues.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <span class="eyebrow">04 / LET'S WORK TOGETHER</span>
+            <h2 class="contact-title">Have a role, brand campaign, or website in mind?</h2>
+            <p>
+              I'm open to Graphic Designer, Web Designer, and Junior Full-Stack opportunities in Phnom Penh or remote. Reach out directly on Email or Telegram.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <a href="mailto:sokchanmony001@gmail.com" class="contact-tile">
+              <span class="tile-label">EMAIL</span>
+              <strong>sokchanmony001@gmail.com</strong>
+              <span class="tile-arrow">&rarr;</span>
+            </a>
+            <a href="https://t.me/Monyyzzzz" target="_blank" rel="noopener noreferrer" class="contact-tile">
+              <span class="tile-label">TELEGRAM</span>
+              <strong>@Monyyzzzz</strong>
+              <span class="tile-arrow">&rarr;</span>
+            </a>
+            <a href="https://github.com/GunerXzz" target="_blank" rel="noopener noreferrer" class="contact-tile">
+              <span class="tile-label">GITHUB</span>
+              <strong>github.com/GunerXzz</strong>
+              <span class="tile-arrow">&rarr;</span>
+            </a>
+            <button type="button" class="contact-tile copy-tile" id="copyEmailBtn" data-email="sokchanmony001@gmail.com">
+              <span class="tile-label">QUICK ACTION</span>
+              <strong id="copyEmailLabel">Copy Email Address</strong>
+              <span class="tile-arrow">&#x2398;</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Sok Chanmony &middot; Phnom Penh, Cambodia</span>
+      <div class="footer-links">
+        <a href="#graphic-work">Graphic Work</a>
+        <a href="#web-work">Web Projects</a>
+        <a href="https://www.canva.com/d/0MfE_wRkvZGkFwH" target="_blank" rel="noopener noreferrer">Canva CV</a>
+        <a href="https://github.com/GunerXzz" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Artwork Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Artwork preview">
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog">
+      <button class="lb-close" id="lbClose" type="button" aria-label="Close preview">&times;</button>
+      <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous artwork">&#8592;</button>
+      <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Next artwork">&#8594;</button>
+
+      <div class="lb-media">
+        <img id="lbImage" src="" alt="" />
+      </div>
+      <div class="lb-info">
+        <div class="lb-meta">
+          <span class="lb-cat" id="lbCategory"></span>
+          <span class="lb-counter" id="lbCounter"></span>
+        </div>
+        <h3 id="lbTitle"></h3>
+        <p id="lbDesc"></p>
+        <div class="lb-tags" id="lbTags"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
 </body>
 </html>
