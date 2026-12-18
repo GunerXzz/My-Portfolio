@@ -214,6 +214,26 @@ const ARTWORKS = [
     tags: ['FMCG Food', 'Editorial Layout', 'Social Media']
   },
   {
+    src: 'assets/work/kon-jin-kitchen-choice.jpg',
+    title: 'Kon Jin Chef MSG — #1 Kitchen Choice',
+    client: 'Kon Jin Chef',
+    category: 'product',
+    categoryLabel: 'Product & Brand',
+    featured: true,
+    desc: 'Warm geometric food compositing pairing vibrant stir-fry shrimp, morning glory soup, and greens with crisp product pouch staging.',
+    tags: ['FMCG Food', 'Food Styling', 'Adobe Photoshop']
+  },
+  {
+    src: 'assets/work/kon-jin-chef-taste.jpg',
+    title: "Kon Jin Chef MSG — Authentic Chef's Taste",
+    client: 'Kon Jin Chef',
+    category: 'product',
+    categoryLabel: 'Product & Brand',
+    featured: true,
+    desc: 'Dynamic diagonal triple-pack layout surrounded by freshly plated Khmer dishes and warm golden display typography.',
+    tags: ['FMCG Campaign', 'Photo Compositing', 'Khmer Typography']
+  },
+  {
     src: 'assets/work/psd-451.jpg',
     title: 'Chav Srey Canned Fish — Pairs With Everything',
     client: 'Kon Jin Chef',
