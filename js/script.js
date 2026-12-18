@@ -665,18 +665,20 @@ const ARTWORKS = [
 ];
 
 (function initPortfolio() {
-  // 1. Theme Toggle
+  // 1. Theme Toggle (Light / White default)
   const root = document.documentElement;
   const themeBtn = document.getElementById('themeToggle');
-  const savedTheme = localStorage.getItem('sc-theme');
+  const savedTheme = localStorage.getItem('sc-theme-v2');
   if (savedTheme === 'light' || savedTheme === 'dark') {
     root.setAttribute('data-theme', savedTheme);
+  } else {
+    root.setAttribute('data-theme', 'light');
   }
 
   themeBtn?.addEventListener('click', () => {
-    const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    const next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
     root.setAttribute('data-theme', next);
-    localStorage.setItem('sc-theme', next);
+    localStorage.setItem('sc-theme-v2', next);
   });
 
   // 2. Mobile Navigation

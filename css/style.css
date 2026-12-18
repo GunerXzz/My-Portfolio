@@ -24,19 +24,19 @@
 }
 
 [data-theme="light"] {
-  --bg: #f5f7fa;
-  --bg-alt: #ebf0f5;
+  --bg: #ffffff;
+  --bg-alt: #f6f8fb;
   --surface: #ffffff;
-  --surface-2: #eef2f7;
-  --border: rgba(27, 34, 48, 0.1);
-  --border-strong: rgba(27, 34, 48, 0.2);
-  --text: #18202c;
+  --surface-2: #f1f4f9;
+  --border: rgba(15, 23, 42, 0.09);
+  --border-strong: rgba(15, 23, 42, 0.17);
+  --text: #111827;
   --text-muted: #4b5563;
   --text-soft: #6b7280;
-  --accent: #e03e00;
-  --accent-hover: #c53600;
-  --accent-soft: rgba(224, 62, 0, 0.1);
-  --shadow: 0 18px 40px rgba(20, 30, 50, 0.09);
+  --accent: #e63e00;
+  --accent-hover: #c93500;
+  --accent-soft: rgba(230, 62, 0, 0.09);
+  --shadow: 0 14px 36px rgba(15, 23, 42, 0.08);
 }
 
 *, *::before, *::after {
@@ -115,8 +115,16 @@ button {
   left: -120px;
 }
 
-[data-theme="light"] .bg-glow-1 { background: rgba(255, 72, 0, 0.07); }
-[data-theme="light"] .bg-glow-2 { background: rgba(50, 59, 76, 0.07); }
+[data-theme="light"] .bg-grid { opacity: 0.55; }
+[data-theme="light"] .bg-glow-1 { background: rgba(255, 72, 0, 0.06); }
+[data-theme="light"] .bg-glow-2 { background: rgba(50, 59, 76, 0.05); }
+[data-theme="light"] .portrait-frame { border: 1px solid var(--border); background: #f4f6fa; }
+[data-theme="light"] .art-card,
+[data-theme="light"] .web-card,
+[data-theme="light"] .video-card,
+[data-theme="light"] .panel-card,
+[data-theme="light"] .exp-item { box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04); }
+[data-theme="light"] .lb-media { background: #f3f5f8; }
 
 .container {
   width: min(1220px, calc(100% - 2.5rem));
